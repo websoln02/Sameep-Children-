@@ -1,0 +1,17 @@
+# Netlify Configuration File
+# This file automates your deployment on Netlify, ensuring seamless installation, building, and routing.
+
+[build]
+  # The build command compiled by Vite
+  command = "npm run build"
+  
+  # The output directory compiled static files are written to
+  publish = "dist"
+
+# Handles single-page application (SPA) client-side routing
+# If your application scales to include client-side routing in the future (e.g. React Router),
+# this keeps direct page reloads and deep URLs from resulting in 404 errors.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

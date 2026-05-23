@@ -1,0 +1,6 @@
+{
+  "name": "Sameep Children Hospital",
+  "description": "Warm, caring, and modern website of Sameep Children Hospital in Vadodara, Gujarat, providing premium pediatric care for children and infants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
